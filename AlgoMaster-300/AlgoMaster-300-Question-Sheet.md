@@ -56,24 +56,24 @@
 ### Traversal and Counting
 | Done | Question | Difficulty | Frequency | LeetCode |
 |:---:|---|---|---:|---|
-|  | Longest Common Prefix | Easy | 5/5 | https://leetcode.com/problems/longest-common-prefix |
-|  | Number of Zero-Filled Subarrays | Medium | 1/5 | https://leetcode.com/problems/number-of-zero-filled-subarrays |
+| ✅ | Longest Common Prefix | Easy | 5/5 | https://leetcode.com/problems/longest-common-prefix |
+| ✅ | Number of Zero-Filled Subarrays | Medium | 1/5 | https://leetcode.com/problems/number-of-zero-filled-subarrays |
 
 ### In-place Rearrangement
 | Done | Question | Difficulty | Frequency | LeetCode |
 |:---:|---|---|---:|---|
-|  | Rotate Array | Medium | 4/5 | https://leetcode.com/problems/rotate-array |
-|  | Increasing Triplet Subsequence | Medium | 3/5 | https://leetcode.com/problems/increasing-triplet-subsequence |
+| ✅ | Rotate Array | Medium | 4/5 | https://leetcode.com/problems/rotate-array |
+| ✅ | Increasing Triplet Subsequence | Medium | 3/5 | https://leetcode.com/problems/increasing-triplet-subsequence |
 
 ### Majority Voting (Boyer-Moore)
 | Done | Question | Difficulty | Frequency | LeetCode |
 |:---:|---|---|---:|---|
-|  | Majority Element | Easy | 5/5 | https://leetcode.com/problems/majority-element |
+| ✅ | Majority Element | Easy | 5/5 | https://leetcode.com/problems/majority-element |
 
 ### Simulation and String Building
 | Done | Question | Difficulty | Frequency | LeetCode |
 |:---:|---|---|---:|---|
-|  | Reverse Words in a String | Medium | 4/5 | https://leetcode.com/problems/reverse-words-in-a-string |
+| ✅ | Reverse Words in a String | Medium | 4/5 | https://leetcode.com/problems/reverse-words-in-a-string |
 |  | Zigzag Conversion | Medium | 5/5 | https://leetcode.com/problems/zigzag-conversion |
 |  | Guess the Word | Hard | 4/5 | https://leetcode.com/problems/guess-the-word |
 
