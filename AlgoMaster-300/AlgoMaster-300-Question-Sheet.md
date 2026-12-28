@@ -74,8 +74,8 @@
 | Done | Question | Difficulty | Frequency | LeetCode |
 |:---:|---|---|---:|---|
 | ✅ | Reverse Words in a String | Medium | 4/5 | https://leetcode.com/problems/reverse-words-in-a-string |
-|  | Zigzag Conversion | Medium | 5/5 | https://leetcode.com/problems/zigzag-conversion |
-|  | Guess the Word | Hard | 4/5 | https://leetcode.com/problems/guess-the-word |
+| ✅ | Zigzag Conversion | Medium | 5/5 | https://leetcode.com/problems/zigzag-conversion |
+| ✅ | Guess the Word | Hard | 4/5 | https://leetcode.com/problems/guess-the-word |
 
 ---
 
@@ -85,27 +85,27 @@
 ### Implementation
 | Done | Question | Difficulty | Frequency | LeetCode |
 |:---:|---|---|---:|---|
-|  | Design HashMap | Easy | 4/5 | https://leetcode.com/problems/design-hashmap |
+| ✅ | Design HashMap | Easy | 4/5 | https://leetcode.com/problems/design-hashmap |
 
 ### Lookup and Complement
 | Done | Question | Difficulty | Frequency | LeetCode |
 |:---:|---|---|---:|---|
-|  | Contains Duplicate II | Easy | 4/5 | https://leetcode.com/problems/contains-duplicate-ii |
-|  | Longest Consecutive Sequence | Medium | 5/5 | https://leetcode.com/problems/longest-consecutive-sequence |
-|  | Valid Sudoku | Medium | 4/5 | https://leetcode.com/problems/valid-sudoku |
+| ✅ | Contains Duplicate II | Easy | 4/5 | https://leetcode.com/problems/contains-duplicate-ii |
+| ✅ | Longest Consecutive Sequence | Medium | 5/5 | https://leetcode.com/problems/longest-consecutive-sequence |
+| ✅ | Valid Sudoku | Medium | 4/5 | https://leetcode.com/problems/valid-sudoku |
 
 ### Frequency Counting
 | Done | Question | Difficulty | Frequency | LeetCode |
 |:---:|---|---|---:|---|
-|  | Ransom Note | Easy | 3/5 | https://leetcode.com/problems/ransom-note |
-|  | Maximum Number of Balloons | Easy | 1/5 | https://leetcode.com/problems/maximum-number-of-balloons |
-|  | Number of Good Pairs | Easy | 3/5 | https://leetcode.com/problems/number-of-good-pairs |
-|  | Number of Good Ways to Split a String | Medium | 1/5 | https://leetcode.com/problems/number-of-good-ways-to-split-a-string |
+| ✅ | Ransom Note | Easy | 3/5 | https://leetcode.com/problems/ransom-note |
+| ✅ | Maximum Number of Balloons | Easy | 1/5 | https://leetcode.com/problems/maximum-number-of-balloons |
+| ✅ | Number of Good Pairs | Easy | 3/5 | https://leetcode.com/problems/number-of-good-pairs |
+| ✅ | Number of Good Ways to Split a String | Medium | 1/5 | https://leetcode.com/problems/number-of-good-ways-to-split-a-string |
 
 ### Canonical Keys and Bijection
 | Done | Question | Difficulty | Frequency | LeetCode |
 |:---:|---|---|---:|---|
-|  | Isomorphic Strings | Easy | 4/5 | https://leetcode.com/problems/isomorphic-strings |
+| ✅ | Isomorphic Strings | Easy | 4/5 | https://leetcode.com/problems/isomorphic-strings |
 |  | Group Anagrams | Medium | 5/5 | https://leetcode.com/problems/group-anagrams |
 
 ### Hashing in Practice
